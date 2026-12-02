@@ -75,13 +75,27 @@ const rssPath = lang === 'en' ? '/rss.xml' : '/zh/rss.xml';
     <meta name="twitter:image" content={ogImage} />
     <meta name="theme-color" content="#6366f1" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-PW2W0GXC95"></script>
     <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-PW2W0GXC95');
-      gtag('config', 'G-S3SWEL5RC8'); // GA_ROLLUP_ID: shared integ.life all-sites rollup property
+      // integ.life GA convention: production host only, consent first, no auto page_view,
+      // no ads signals, page_location without query/hash, no referrer. Titles stay the page <title>.
+      (() => {
+        if (location.hostname !== 'blog.integ.life' || window.top !== window.self) return;
+        const GA_ID = 'G-PW2W0GXC95'; // Integ Life Blog property
+        const GA_ROLLUP_ID = 'G-S3SWEL5RC8'; // shared integ.life all-sites rollup property
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+        gtag('js', new Date());
+        gtag('set', { allow_google_signals: false, allow_ad_personalization_signals: false });
+        const page = { page_location: location.origin + location.pathname, page_referrer: '', page_title: document.title };
+        gtag('config', GA_ID, { send_page_view: false, ...page });
+        gtag('config', GA_ROLLUP_ID, { send_page_view: false, ...page });
+        gtag('event', 'page_view', { send_to: [GA_ID, GA_ROLLUP_ID], ...page });
+        const s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+        document.head.append(s);
+      })();
     </script>
   </head>
   <body>
