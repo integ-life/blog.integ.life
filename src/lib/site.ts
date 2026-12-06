@@ -100,15 +100,6 @@ export const PRODUCTS = [
       zh: "分享日常点滴，留存家庭记忆。"
     }
   },
-  {
-    domain: "context.integ.life",
-    name: "Context",
-    url: "https://context.integ.life/",
-    description: {
-      en: "Keep project records and bring verified context to AI.",
-      zh: "留存项目记录，为 AI 提供可追溯的上下文。"
-    }
-  },
 ] as const;
 
 export const LANGUAGES: Record<Lang, { label: string; locale: string; pathPrefix: string }> = {
