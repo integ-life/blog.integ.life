@@ -1,0 +1,36 @@
+# Integ.Life Field Notes
+
+> Integ.Life Field Notes (blog.integ.life) is the blog of Integ Life (https://integ.life/). Bilingual product stories, practical notes, and experiments from across the Integ.Life family of focused apps. Every post is published in English and Chinese.
+
+## Posts (English)
+
+- [Memory should have paths, not piles](https://blog.integ.life/posts/memory-paths-not-piles/): Integ.Life Memory now combines an Inbox with Markdown file paths and collapsible folders, so notes can gain structure without slowing down capture. (2026-08-09)
+- [A todo workspace should answer: what now?](https://blog.integ.life/posts/todo-workspace-what-now/): The current Integ.Life Todo workspace separates Today, Tomorrow, This week, Overdue, and MIT so a large task system can still produce a clear next move. (2026-08-08)
+- [One identity, many focused tools](https://blog.integ.life/posts/one-identity-focused-tools/): Integ.Life now uses a central sign-in across its connected product family, while each product keeps a focused interface and an independent domain. (2026-08-07)
+- [Let ChatGPT review the record without taking control](https://blog.integ.life/posts/chatgpt-review-without-control/): The Integ.Life ChatGPT Connector exposes authorized records through a read-only MCP connection, giving AI real context while keeping decisions and changes with the user. (2026-08-06)
+- [A day inside my personal operating system](https://blog.integ.life/posts/day-in-integ-life/): From morning intake, to ideas, todos, focus sessions, accounting, and ChatGPT review, a personal operating system is useful when the records of the day stay connected. (2026-06-12)
+- [Turn scattered ideas into an executable system](https://blog.integ.life/posts/notes-ai-system/): A productivity system becomes useful when notes, comments, AI review, and todos stay connected instead of living in separate tools. (2026-06-07)
+- [A focus timer should remember the work](https://blog.integ.life/posts/focus-pomodoro-progress/): Pomodoro sessions are more useful when they are attached to todos and become part of a real progress history. (2026-06-06)
+- [Your productivity system has to follow the device you are using](https://blog.integ.life/posts/multi-device-offline-workflow/): Web, Mac, Android, and Wear OS each support a different capture moment, so the system needs offline-first continuity across them. (2026-06-05)
+- [Goals need evidence, not slogans](https://blog.integ.life/posts/goals-need-evidence/): Long-running goals become manageable when milestones, todos, focus sessions, and AI review form a visible execution trail. (2026-06-04)
+- [A personal back office for independent work](https://blog.integ.life/posts/personal-back-office/): Freelancers and self-directed workers need a lightweight way to connect time, money, follow-ups, ideas, and execution history. (2026-06-03)
+
+## 文章（中文）
+
+- [记忆库需要路径，而不是堆积](https://blog.integ.life/zh/posts/memory-paths-not-piles/): Integ.Life 记忆库现在把 Inbox、Markdown 文件路径和可折叠文件夹放在一起，让记录保持顺手，也让重要内容逐渐获得结构。 (2026-08-09)
+- [Todo 工作台应该回答：现在做什么？](https://blog.integ.life/zh/posts/todo-workspace-what-now/): 现在的 Integ.Life Todo 工作台把 Today、Tomorrow、This week、Overdue 和 MIT 分开，让大型任务系统仍然能给出清晰的下一步。 (2026-08-08)
+- [一个身份，多个聚焦工具](https://blog.integ.life/zh/posts/one-identity-focused-tools/): Integ.Life 现在让关联产品共享中心登录，同时让每个产品保留清晰用途、独立域名和自己的界面。 (2026-08-07)
+- [让 ChatGPT 看记录，但不接管系统](https://blog.integ.life/zh/posts/chatgpt-review-without-control/): Integ.Life ChatGPT Connector 通过只读 MCP 连接提供授权记录，让 AI 获得真实上下文，同时把决定和修改权留给用户。 (2026-08-06)
+- [我一天怎么用 integ.life 管理工作](https://blog.integ.life/zh/posts/day-in-integ-life/): 从早上的收入口，到想法处理、待办、专注、记账和 ChatGPT review，个人操作系统的价值在于让一天里的记录不断线。 (2026-06-12)
+- [把想法变成可执行系统](https://blog.integ.life/zh/posts/notes-ai-system/): 当笔记、评论、AI 建议和待办保持连接时，效率系统才真正开始发挥作用。 (2026-06-07)
+- [番茄钟不只是倒计时](https://blog.integ.life/zh/posts/focus-pomodoro-progress/): 当每次专注都绑定待办并进入进度记录时，番茄钟才真正变成工作系统的一部分。 (2026-06-06)
+- [效率系统要跟上你正在使用的设备](https://blog.integ.life/zh/posts/multi-device-offline-workflow/): 网页、Mac、Android 和 Wear OS 承担不同的记录时刻，所以系统需要跨设备的离线优先连续性。 (2026-06-05)
+- [目标不是口号，要有证据](https://blog.integ.life/zh/posts/goals-need-evidence/): 长期目标只有连接里程碑、待办、专注记录和 AI 复盘，才会形成可见的执行轨迹。 (2026-06-04)
+- [给独立工作的个人后台](https://blog.integ.life/zh/posts/personal-back-office/): 自由职业者和自我驱动的工作者，需要轻量地连接时间、金钱、跟进事项、想法和执行历史。 (2026-06-03)
+
+## Feeds and more
+
+- [RSS (English)](https://blog.integ.life/rss.xml)
+- [RSS (中文)](https://blog.integ.life/zh/rss.xml)
+- [Archive](https://blog.integ.life/archive/)
+- [Integ Life](https://integ.life/): the family of sites the posts are about.
