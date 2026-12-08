@@ -8,17 +8,30 @@
       })();
     </script><title>整理 | Integ.Life Field Notes</title><meta name="description" content="标签为 整理 的中文效率文章。"><meta name="author" content="Albert"><link rel="canonical" href="https://blog.integ.life/zh/tags/%E6%95%B4%E7%90%86/"><link rel="alternate" type="application/rss+xml" title="Integ.Life Field Notes RSS" href="https://blog.integ.life/zh/rss.xml"><link rel="alternate" hreflang="en" href="https://blog.integ.life/tags/"><link rel="alternate" hreflang="zh-CN" href="https://blog.integ.life/zh/tags/%E6%95%B4%E7%90%86/"><link rel="alternate" hreflang="x-default" href="https://blog.integ.life/tags/"><meta property="og:site_name" content="Integ.Life Field Notes"><meta property="og:type" content="website"><meta property="og:title" content="整理 | Integ.Life Field Notes"><meta property="og:description" content="标签为 整理 的中文效率文章。"><meta property="og:url" content="https://blog.integ.life/zh/tags/%E6%95%B4%E7%90%86/"><meta property="og:image" content="https://blog.integ.life/images/social/01-notes-ai-system.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="整理 | Integ.Life Field Notes"><meta name="twitter:description" content="标签为 整理 的中文效率文章。"><meta name="twitter:image" content="https://blog.integ.life/images/social/01-notes-ai-system.png"><meta name="theme-color" content="#6366f1"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><script>
       // integ.life GA convention: production host only, consent first, no auto page_view,
-      // no ads signals, page_location without query/hash, no referrer. Titles stay the page <title>.
+      // no ads signals, page_location keeps only the utm tags of the query (no hash), page_referrer is the
+      // external referrer's origin (same host: ''). Titles stay the page <title>.
       (() => {
         if (location.hostname !== 'blog.integ.life' || window.top !== window.self) return;
         const GA_ID = 'G-PW2W0GXC95'; // Integ Life Blog property
         const GA_ROLLUP_ID = 'G-S3SWEL5RC8'; // shared integ.life all-sites rollup property
+        const search = new URLSearchParams(location.search);
+        const utm = new URLSearchParams();
+        for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content']) {
+          if (search.get(key)) utm.set(key, search.get(key));
+        }
+        let referrer = '';
+        try {
+          const from = document.referrer ? new URL(document.referrer) : null;
+          if (from && from.hostname !== location.hostname) referrer = from.origin + '/';
+        } catch (e) {
+          referrer = '';
+        }
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
         gtag('js', new Date());
         gtag('set', { allow_google_signals: false, allow_ad_personalization_signals: false });
-        const page = { page_location: location.origin + location.pathname, page_referrer: '', page_title: document.title };
+        const page = { page_location: 'https://blog.integ.life' + location.pathname + (utm.toString() ? '?' + utm : ''), page_referrer: referrer, page_title: document.title };
         gtag('config', GA_ID, { send_page_view: false, ...page });
         gtag('config', GA_ROLLUP_ID, { send_page_view: false, ...page });
         gtag('event', 'page_view', { send_to: [GA_ID, GA_ROLLUP_ID], ...page });
