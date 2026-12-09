@@ -84,6 +84,22 @@ const rssPath = lang === 'en' ? '/rss.xml' : '/zh/rss.xml';
       // external referrer's origin (same host: ''). Titles stay the page <title>.
       (() => {
         if (location.hostname !== 'blog.integ.life' || window.top !== window.self) return;
+        // Internal visits (the owner's own devices): ?internal=1 sets the family-wide cookie, ?internal=0 clears it.
+        // While it is set nothing is queued or loaded. Same function as internalVisit in public/integ-gtm.js (that
+        // file loads later, so this copy runs first).
+        const internalVisit = () => {
+          try {
+            const flag = new URLSearchParams(location.search).get('internal');
+            const cookie = (value, age) =>
+              (document.cookie = 'integ_internal=' + value + '; Domain=.integ.life; Path=/; Max-Age=' + age + '; SameSite=Lax; Secure');
+            if (flag === '0') cookie('', 0);
+            else if (flag !== null) cookie('1', 63072000);
+            return /(?:^|;\s*)integ_internal=1(?:;|$)/.test(document.cookie);
+          } catch (e) {
+            return false;
+          }
+        };
+        if (internalVisit()) return;
         const GA_ID = 'G-PW2W0GXC95'; // Integ Life Blog property
         const GA_ROLLUP_ID = 'G-S3SWEL5RC8'; // shared integ.life all-sites rollup property
         const search = new URLSearchParams(location.search);
@@ -111,6 +127,13 @@ const rssPath = lang === 'en' ? '/rss.xml' : '/zh/rss.xml';
         s.async = true;
         s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
         document.head.append(s);
+        // The family GTM container and the universal events (public/integ-gtm.js). It never sends page_view; it
+        // gets the same sanitized page fields as the page_view above.
+        const family = document.createElement('script');
+        family.async = true;
+        family.src = '/integ-gtm.js?v=1';
+        family.onload = () => window.integGtm && window.integGtm.start({ ga_id: GA_ID, kind: 'content', ...page });
+        document.head.append(family);
       })();
     </script>
   </head>
