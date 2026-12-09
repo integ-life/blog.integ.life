@@ -16,6 +16,7 @@ type Props = {
   image?: string;
   type?: 'website' | 'article';
   alternates?: AlternateLink[];
+  jsonLd?: Record<string, unknown>;
 };
 
 const {
@@ -28,6 +29,7 @@ const {
     { lang: 'en', path: '/' },
     { lang: 'zh', path: '/zh/' },
   ],
+  jsonLd,
 } = Astro.props;
 
 const copy = COPY[lang];
@@ -75,6 +77,7 @@ const rssPath = lang === 'en' ? '/rss.xml' : '/zh/rss.xml';
     <meta name="twitter:image" content={ogImage} />
     <meta name="theme-color" content="#6366f1" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
     <script is:inline>
       // integ.life GA convention: production host only, consent first, no auto page_view,
       // no ads signals, page_location keeps only the utm tags of the query (no hash), page_referrer is the

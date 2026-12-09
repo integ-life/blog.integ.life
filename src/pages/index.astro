@@ -10,9 +10,19 @@ const posts = getPosts(lang);
 const leadPost = posts[0];
 const remainingPosts = posts.slice(1);
 const topics = getTagGroups(lang).slice(0, 10);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Blog',
+  name: SITE.name,
+  url: `${SITE.url}/`,
+  description: SITE.defaultDescription,
+  inLanguage: 'en',
+  publisher: { '@type': 'Organization', name: 'Integ Life', url: 'https://integ.life/' },
+};
 ---
 
 <BaseLayout
+  jsonLd={jsonLd}
   title={SITE.defaultTitle}
   description={SITE.defaultDescription}
   lang={lang}

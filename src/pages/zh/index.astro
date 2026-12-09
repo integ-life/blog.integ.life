@@ -10,9 +10,19 @@ const posts = getPosts(lang);
 const leadPost = posts[0];
 const remainingPosts = posts.slice(1);
 const topics = getTagGroups(lang).slice(0, 10);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Blog',
+  name: SITE.name,
+  url: `${SITE.url}/zh/`,
+  description: '来自整个 Integ.Life 聚焦 App 产品家族的双语产品故事、实践笔记与实验。',
+  inLanguage: 'zh-CN',
+  publisher: { '@type': 'Organization', name: 'Integ Life', url: 'https://integ.life/' },
+};
 ---
 
 <BaseLayout
+  jsonLd={jsonLd}
   title={SITE.defaultTitle}
   description="来自整个 Integ.Life 聚焦 App 产品家族的双语产品故事、实践笔记与实验。"
   lang={lang}
