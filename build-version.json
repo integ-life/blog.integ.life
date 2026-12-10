@@ -2,9 +2,9 @@
   "schema": "integ.life/build-version/v1",
   "repository": "integ-life/blog.integ.life",
   "service": "blog.integ.life",
-  "version": "git-b9441b89ad20",
-  "commit": "b9441b89ad205ba3c3a8545a9f7bd2b76a4bda70",
-  "builtAt": "2026-12-10T07:38:17.513Z",
+  "version": "git-c44ad9cada01",
+  "commit": "c44ad9cada01ecb59cf2c01a22346460c99dbe14",
+  "builtAt": "2026-12-10T08:10:13.880Z",
   "dirty": false,
   "uiVersion": "0.7.0"
 }
