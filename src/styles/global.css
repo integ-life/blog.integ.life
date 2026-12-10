@@ -391,7 +391,7 @@ h3 {
 
 .lead-post {
   display: grid;
-  grid-template-columns: 6.5rem minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
   align-items: start;
   border-bottom: 1px solid var(--border);
@@ -552,6 +552,9 @@ h3 {
 .post-visual-image {
   display: block;
   width: 100%;
+  /* The <img> carries width/height attributes (1280x800); without height:auto the
+     800px attribute wins and aspect-ratio is ignored, producing tall strips. */
+  height: auto;
   aspect-ratio: 16 / 10;
   border: 0;
   border-radius: inherit;
@@ -561,9 +564,8 @@ h3 {
 }
 
 .lead-post__visual .post-visual-image,
-.article-row__visual .post-visual-image,
-.post-visual-image.compact {
-  aspect-ratio: 1;
+.article-row__visual .post-visual-image {
+  border-radius: 6px;
 }
 
 .explainer-visual {
@@ -1349,7 +1351,13 @@ h3 {
   }
 
   .lead-post {
-    grid-template-columns: 13rem minmax(0, 1fr);
+    grid-template-columns: 15rem minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .article-row {
+    grid-template-columns: 9rem minmax(0, 1fr);
+    gap: 1.25rem;
   }
 
   .lead-post__visual .explainer-visual {
