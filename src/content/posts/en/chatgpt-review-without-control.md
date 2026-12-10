@@ -10,9 +10,10 @@ heroAlt: "The Integ.Life ChatGPT Connector page showing its MCP endpoint and rea
 visualMode: "hero"
 translationKey: "chatgpt-review-without-control"
 draft: false
+featured: true
 ---
 
-This is the final article in a four-part update on the current Integ.Life workflow.
+This is the final article in a three-part update on the current Integ.Life workflow.
 
 AI advice is often generic for a simple reason: the AI cannot see the record behind the question. If I ask, “How did my week go?” but provide no todos, notes, goals, focus sessions, or money records, the answer can only reflect the story I happen to remember.
 
@@ -55,6 +56,6 @@ The most useful prompts are not commands to optimize an entire life. They are bo
 
 These prompts preserve a healthy division of labor. Integ.Life keeps the durable record. The connector provides authorized context. ChatGPT helps interpret it. The user remains responsible for meaning and action.
 
-Across this series, the same principle keeps appearing: folders organize memory without blocking capture; focused views turn task storage into a decision; shared identity connects products without merging everything; and MCP adds AI context without giving away control.
+Across this series, the same principle keeps appearing: folders organize memory without blocking capture; focused views turn task storage into a decision; and MCP adds AI context without giving away control.
 
 The goal is not maximum automation. It is continuity with understandable boundaries.

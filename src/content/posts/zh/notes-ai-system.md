@@ -8,7 +8,8 @@ coverAlt: "零散想法连接到笔记页面与可执行任务卡片"
 heroImage: "/images/social/01-notes-ai-system.png"
 heroAlt: "integ.life 说明图：笔记、AI 评论与生成待办"
 translationKey: "notes-ai-system"
-featured: true
+featured: false
+draft: true
 ---
 
 大多数效率工具都很擅长“收集”。收集当然重要，但它只是第一步。更难的问题是：一个想法写下来之后，接下来会发生什么？

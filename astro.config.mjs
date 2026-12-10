@@ -37,9 +37,27 @@ function lastmodFor(url) {
   return lastmods.get(url) ?? newestByTag.get(url) ?? newest[lang] ?? newest.en;
 }
 
+// Unpublished posts (draft: true) keep a static redirect page to their blog home so old links do not 404.
+// GitHub Pages cannot do server redirects; Astro emits a meta-refresh page with a canonical link per entry.
+const UNPUBLISHED_SLUGS = [
+  'day-in-integ-life',
+  'one-identity-focused-tools',
+  'focus-pomodoro-progress',
+  'notes-ai-system',
+  'goals-need-evidence',
+  'multi-device-offline-workflow',
+  'personal-back-office',
+];
+const redirects = {};
+for (const slug of UNPUBLISHED_SLUGS) {
+  redirects[`/posts/${slug}/`] = '/';
+  redirects[`/zh/posts/${slug}/`] = '/zh/';
+}
+
 export default defineConfig({
   site: SITE_URL,
   trailingSlash: 'always',
+  redirects,
   integrations: [
     sitemap({
       i18n: {

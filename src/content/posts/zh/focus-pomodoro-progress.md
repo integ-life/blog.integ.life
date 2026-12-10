@@ -8,7 +8,8 @@ coverAlt: "专注计时器与任务卡片连接到完成工作的标记"
 heroImage: "/images/social/02-focus-pomodoro.png"
 heroAlt: "integ.life 说明图：进行中的番茄钟和绑定待办"
 translationKey: "focus-pomodoro-progress"
-featured: true
+featured: false
+draft: true
 ---
 
 做一个从 25 分钟开始倒计时的计时器并不难。更有价值的是，一个计时器能帮你理解注意力到底去了哪里。

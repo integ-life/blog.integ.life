@@ -9,6 +9,7 @@ heroImage: "/images/social/03-multidevice-offline.png"
 heroAlt: "integ.life explainer card showing web, Android, and Wear OS sync"
 translationKey: "multi-device-offline-workflow"
 featured: false
+draft: true
 ---
 
 Real work does not happen on one device.

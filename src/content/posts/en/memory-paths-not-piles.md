@@ -10,9 +10,10 @@ heroAlt: "An explainer visual about turning connected notes into an executable s
 visualMode: "explainer"
 translationKey: "memory-paths-not-piles"
 draft: false
+featured: true
 ---
 
-This is part one of a four-part update on the current Integ.Life workflow.
+This is part one of a three-part update on the current Integ.Life workflow.
 
 The fastest way to make a note system unusable is to demand perfect organization at capture time. A thought arrives, but before saving it you have to choose a notebook, invent a category, and decide where it belongs. The structure meant to help becomes a reason not to write.
 

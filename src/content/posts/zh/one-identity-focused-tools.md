@@ -9,7 +9,7 @@ heroImage: "/images/social/03-multidevice-offline.png"
 heroAlt: "Integ.Life 工作流在多个使用场景之间保持连续的说明图"
 visualMode: "explainer"
 translationKey: "one-identity-focused-tools"
-draft: false
+draft: true
 ---
 
 这是 Integ.Life 近期功能更新系列的第三篇。

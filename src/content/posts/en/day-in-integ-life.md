@@ -9,7 +9,8 @@ heroImage: "/images/posts/day-in-integ-life/home-intake.png"
 heroAlt: "Real integ.life product screenshot showing ideas, todos, and recent notes on the home page"
 visualMode: "hero"
 translationKey: "day-in-integ-life"
-featured: true
+featured: false
+draft: true
 ---
 
 The problem with many productivity tools is not that they lack features. It is that the records of a real workday become disconnected.

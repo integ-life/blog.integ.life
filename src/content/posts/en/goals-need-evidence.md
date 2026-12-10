@@ -9,6 +9,7 @@ heroImage: "/images/social/04-goals-ai-review.png"
 heroAlt: "integ.life explainer card showing goals, milestones, and AI completion review"
 translationKey: "goals-need-evidence"
 featured: false
+draft: true
 ---
 
 Goals are easy to write and easy to forget.

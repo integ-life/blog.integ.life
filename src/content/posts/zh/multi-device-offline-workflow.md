@@ -9,6 +9,7 @@ heroImage: "/images/social/03-multidevice-offline.png"
 heroAlt: "integ.life 说明图：Web、Android 和 Wear OS 同步"
 translationKey: "multi-device-offline-workflow"
 featured: false
+draft: true
 ---
 
 真实工作不会只发生在一台设备上。

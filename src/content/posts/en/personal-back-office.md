@@ -9,6 +9,7 @@ heroImage: "/images/social/05-personal-backoffice.png"
 heroAlt: "integ.life explainer card showing accounting, time tracking, and people follow-ups"
 translationKey: "personal-back-office"
 featured: false
+draft: true
 ---
 
 Independent work creates operational overhead.

@@ -8,7 +8,8 @@ coverAlt: "Scattered ideas connected to notebook pages and actionable task cards
 heroImage: "/images/social/01-notes-ai-system.png"
 heroAlt: "integ.life explainer card showing notes, AI comments, and generated todos"
 translationKey: "notes-ai-system"
-featured: true
+featured: false
+draft: true
 ---
 
 Most productivity tools are optimized for capture. Capture matters, but it is only the first step. The harder problem is continuity: what happens to an idea after it is written down?

@@ -10,6 +10,7 @@ heroAlt: "把相互连接的笔记逐步变成可执行系统的说明图"
 visualMode: "explainer"
 translationKey: "memory-paths-not-piles"
 draft: false
+featured: true
 ---
 
 这是 Integ.Life 近期功能更新系列的第一篇。

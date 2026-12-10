@@ -9,7 +9,8 @@ heroImage: "/images/posts/day-in-integ-life/home-intake.png"
 heroAlt: "integ.life 真实界面截图：主页同时显示想法、待办和最近笔记"
 visualMode: "hero"
 translationKey: "day-in-integ-life"
-featured: true
+featured: false
+draft: true
 ---
 
 很多效率工具的问题，不是功能太少，而是一天里的记录彼此断开。

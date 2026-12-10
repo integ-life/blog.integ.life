@@ -10,6 +10,7 @@ heroAlt: "Integ.Life ChatGPT Connector 页面展示 MCP 地址和只读范围"
 visualMode: "hero"
 translationKey: "chatgpt-review-without-control"
 draft: false
+featured: true
 ---
 
 这是 Integ.Life 近期功能更新系列的最后一篇。
@@ -55,6 +56,6 @@ Connector 使用网页授权，而不是要求用户把私密数据或长期凭�
 
 这种提问保留了健康分工：Integ.Life 保存长期记录，Connector 提供授权上下文，ChatGPT 帮助解释，而意义和行动仍然由用户负责。
 
-回看整个系列，同一个原则不断出现：文件夹帮助整理记忆，但不阻碍记录；聚焦视图把任务库存变成当前决定；统一身份连接产品，但不合并一切；MCP 让 AI 获得上下文，但不交出控制权。
+回看整个系列，同一个原则不断出现：文件夹帮助整理记忆，但不阻碍记录；聚焦视图把任务库存变成当前决定；MCP 让 AI 获得上下文，但不交出控制权。
 
 目标不是最大程度自动化，而是在边界清楚的前提下保持连续性。

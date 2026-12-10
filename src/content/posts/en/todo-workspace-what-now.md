@@ -10,9 +10,10 @@ heroAlt: "An explainer visual showing focus time connected to a real todo"
 visualMode: "explainer"
 translationKey: "todo-workspace-what-now"
 draft: false
+featured: true
 ---
 
-This is part two of a four-part update on the current Integ.Life workflow.
+This is part two of a three-part update on the current Integ.Life workflow.
 
 A task system can contain everything and still fail at the moment that matters. You open it at 9:00, see dozens of items, and still do not know what to begin.
 
@@ -50,4 +51,4 @@ Once selected, the MIT can be paired with a Pomodoro session. The workspace answ
 
 This is where planning becomes evidence. At review time, the question is no longer only “Did I check it off?” It can also be “Did the work I called important receive focused time?”
 
-Next in the series: why Integ.Life moved to one identity across several focused products, instead of turning every capability into one giant application.
+Next in the series: how ChatGPT can review these records through a read-only connection, without taking control of them.

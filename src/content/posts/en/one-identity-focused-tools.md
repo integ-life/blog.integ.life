@@ -9,7 +9,7 @@ heroImage: "/images/social/03-multidevice-offline.png"
 heroAlt: "An explainer visual showing an Integ.Life workflow continuing across surfaces"
 visualMode: "explainer"
 translationKey: "one-identity-focused-tools"
-draft: false
+draft: true
 ---
 
 This is part three of a four-part update on the current Integ.Life workflow.

@@ -9,6 +9,7 @@ heroImage: "/images/social/05-personal-backoffice.png"
 heroAlt: "integ.life 说明图：记账、时间追踪和人际跟进"
 translationKey: "personal-back-office"
 featured: false
+draft: true
 ---
 
 独立工作会带来很多运营开销。

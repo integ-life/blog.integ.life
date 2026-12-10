@@ -9,6 +9,7 @@ heroImage: "/images/social/04-goals-ai-review.png"
 heroAlt: "integ.life 说明图：目标、里程碑和 AI 完成度评估"
 translationKey: "goals-need-evidence"
 featured: false
+draft: true
 ---
 
 目标很容易写下，也很容易被忘掉。

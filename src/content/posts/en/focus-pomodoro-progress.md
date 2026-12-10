@@ -8,7 +8,8 @@ coverAlt: "A focus timer and task cards connected to tokens of completed work"
 heroImage: "/images/social/02-focus-pomodoro.png"
 heroAlt: "integ.life explainer card showing a running pomodoro and a linked todo"
 translationKey: "focus-pomodoro-progress"
-featured: true
+featured: false
+draft: true
 ---
 
 A timer that counts down from 25 minutes is easy to build. A timer that helps you understand where your attention went is more valuable.
