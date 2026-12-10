@@ -15,8 +15,8 @@ importers:
         specifier: ^3.6.0
         version: 3.7.4
       '@integ-life/ui':
-        specifier: file:vendor/integ-life-ui-0.8.1.tgz
-        version: file:vendor/integ-life-ui-0.8.1.tgz
+        specifier: file:vendor/integ-life-ui-0.8.2.tgz
+        version: file:vendor/integ-life-ui-0.8.2.tgz
       astro:
         specifier: ^5.16.0
         version: 5.18.2(@types/node@24.19.2)(rollup@4.64.5)(typescript@5.9.3)(yaml@2.9.1)
@@ -581,9 +581,9 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@integ-life/ui@file:vendor/integ-life-ui-0.8.1.tgz':
-    resolution: {integrity: sha512-Q2xM6gS8dWc6w790/zcDB/AT4jOxJ1Ib+9A4vSYdWR6s9mtJnSW8LPIcpAX4GkCY1mUKu+Yf2EJK3PNd6OvC/g==, tarball: file:vendor/integ-life-ui-0.8.1.tgz}
-    version: 0.8.1
+  '@integ-life/ui@file:vendor/integ-life-ui-0.8.2.tgz':
+    resolution: {integrity: sha512-FXuQz4Lc2zG412/IXdcNskBw4qI3WtK1yIysCvGiW1KzflbP08jUyspDxoqa68dBiiHrHSTWzCvD19nBTk+DcA==, tarball: file:vendor/integ-life-ui-0.8.2.tgz}
+    version: 0.8.2
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
@@ -2640,7 +2640,7 @@ snapshots:
   '@img/sharp-win32-x64@0.34.5':
     optional: true
 
-  '@integ-life/ui@file:vendor/integ-life-ui-0.8.1.tgz': {}
+  '@integ-life/ui@file:vendor/integ-life-ui-0.8.2.tgz': {}
 
   '@jridgewell/sourcemap-codec@1.6.0': {}
 
