@@ -91,15 +91,6 @@ export const PRODUCTS = [
       zh: "记录物品，查找它们的存放位置。"
     }
   },
-  {
-    domain: "family.integ.life",
-    name: "Family Daily",
-    url: "https://family.integ.life/",
-    description: {
-      en: "Share everyday moments and preserve family memories.",
-      zh: "分享日常点滴，留存家庭记忆。"
-    }
-  },
 ] as const;
 
 export const LANGUAGES: Record<Lang, { label: string; locale: string; pathPrefix: string }> = {
