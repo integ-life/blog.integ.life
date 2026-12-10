@@ -13,15 +13,6 @@ export const SITE = {
 
 export const PRODUCTS = [
   {
-    domain: 'app.integ.life',
-    name: 'Integ.Life App',
-    url: 'https://app.integ.life',
-    description: {
-      en: 'A private operating system for notes, tasks, goals, focus, people, and money.',
-      zh: '连接笔记、待办、目标、专注、人际与财务的私人操作系统。',
-    },
-  },
-  {
     domain: 'lang.integ.life',
     name: 'Lingulet',
     url: 'https://lang.integ.life',
@@ -141,7 +132,7 @@ export const COPY: Record<Lang, {
     themeToggle: 'Toggle theme',
     homeEyebrow: 'Notes from the Integ.Life family',
     homeTitle: 'Stories from many focused apps.',
-    homeIntro: 'Product stories, practical notes, and experiments from across Integ.Life—not only the personal operating system at app.integ.life.',
+    homeIntro: 'Product stories, practical notes, and experiments from across Integ.Life.',
     homeSecondary: 'Albert’s field notes on building and using the focused tools across Integ.Life.',
     productsEyebrow: 'One family, many tools',
     productsTitle: 'Explore the apps',
@@ -168,7 +159,7 @@ export const COPY: Record<Lang, {
     themeToggle: '切换主题',
     homeEyebrow: '来自 Integ.Life 产品家族的笔记',
     homeTitle: '多个聚焦 App 的产品故事。',
-    homeIntro: '这里记录整个 Integ.Life 产品家族的故事、实践与实验，不再只聚焦 app.integ.life 的个人操作系统。',
+    homeIntro: '这里记录整个 Integ.Life 产品家族的故事、实践与实验。',
     homeSecondary: 'Albert 关于构建和使用 Integ.Life 各个聚焦工具的实践笔记。',
     productsEyebrow: '一个家族，多个工具',
     productsTitle: '探索所有 App',
