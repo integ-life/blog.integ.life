@@ -15,8 +15,8 @@ importers:
         specifier: ^3.6.0
         version: 3.7.4
       '@integ-life/ui':
-        specifier: file:vendor/integ-life-ui-0.8.0.tgz
-        version: file:vendor/integ-life-ui-0.8.0.tgz(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+        specifier: file:vendor/integ-life-ui-0.8.1.tgz
+        version: file:vendor/integ-life-ui-0.8.1.tgz
       astro:
         specifier: ^5.16.0
         version: 5.18.2(@types/node@24.19.2)(rollup@4.64.5)(typescript@5.9.3)(yaml@2.9.1)
@@ -581,9 +581,9 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@integ-life/ui@file:vendor/integ-life-ui-0.8.0.tgz':
-    resolution: {integrity: sha512-kXjKkXx0okqv6zhE7CObDfIt+1NfiV52zySikzB0ETIjwIZ5GamUfEjAhrJmcrx+ar3mirG8GL52KJrhBp0qyg==, tarball: file:vendor/integ-life-ui-0.8.0.tgz}
-    version: 0.8.0
+  '@integ-life/ui@file:vendor/integ-life-ui-0.8.1.tgz':
+    resolution: {integrity: sha512-Q2xM6gS8dWc6w790/zcDB/AT4jOxJ1Ib+9A4vSYdWR6s9mtJnSW8LPIcpAX4GkCY1mUKu+Yf2EJK3PNd6OvC/g==, tarball: file:vendor/integ-life-ui-0.8.1.tgz}
+    version: 0.8.1
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
@@ -1658,15 +1658,6 @@ packages:
   radix3@1.1.2:
     resolution: {integrity: sha512-b484I/7b8rDEdSDKckSSBA8knMpcdsXudlE/LNL639wFoHKwLbEkQFZHWEYwDC0wa0FKUcCY+GAF73Z7wxNVFA==}
 
-  react-dom@19.3.0:
-    resolution: {integrity: sha512-JDk8dgif51OjFoDE70+OT9ICyYr+69HlmihNwp1+Nsfbna3t5sIiCa9ZJktDmQ4/1b/rn26hIAR2uYXDMr5r0Q==}
-    peerDependencies:
-      react: ^19.3.0
-
-  react@19.3.0:
-    resolution: {integrity: sha512-E8LUcbtBWt20bbl2YoHfx4ZDBdxVTfOKtCZn9cDSJ4l6/nuoApcpIBcj47t2wZoVX8g2ZHuMHbiShgCR1T5Sog==}
-    engines: {node: '>=0.10.0'}
-
   readdirp@4.1.2:
     resolution: {integrity: sha512-GDhwkLfywWL2s6vEjyhri+eXmfH6j1L7JE27WhqLeYzoh/A3DBaYGEj2H/HFZCn/kMfim73FXxEJTw06WtxQwg==}
     engines: {node: '>= 14.18.0'}
@@ -1749,9 +1740,6 @@ packages:
   sax@1.6.1:
     resolution: {integrity: sha512-42tBVwLWnaQvW5zc4HbZrTuWccECCZfBi92FDuwtqxasH+JbPB3/FOKb1m222K42R4WxuxzzMsTswfzgtSu64Q==}
     engines: {node: '>=11.0.0'}
-
-  scheduler@0.28.0:
-    resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==}
 
   semver@6.3.1:
     resolution: {integrity: sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==}
@@ -2652,10 +2640,7 @@ snapshots:
   '@img/sharp-win32-x64@0.34.5':
     optional: true
 
-  '@integ-life/ui@file:vendor/integ-life-ui-0.8.0.tgz(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
-    optionalDependencies:
-      react: 19.3.0
-      react-dom: 19.3.0(react@19.3.0)
+  '@integ-life/ui@file:vendor/integ-life-ui-0.8.1.tgz': {}
 
   '@jridgewell/sourcemap-codec@1.6.0': {}
 
@@ -4012,15 +3997,6 @@ snapshots:
 
   radix3@1.1.2: {}
 
-  react-dom@19.3.0(react@19.3.0):
-    dependencies:
-      react: 19.3.0
-      scheduler: 0.28.0
-    optional: true
-
-  react@19.3.0:
-    optional: true
-
   readdirp@4.1.2: {}
 
   readdirp@5.1.1: {}
@@ -4171,9 +4147,6 @@ snapshots:
       queue-microtask: 1.2.3
 
   sax@1.6.1: {}
-
-  scheduler@0.28.0:
-    optional: true
 
   semver@6.3.1: {}
 
