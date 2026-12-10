@@ -82,15 +82,6 @@ export const PRODUCTS = [
       zh: '记录整个产品家族的产品故事、实践笔记与设计思考。',
     },
   },
-  {
-    domain: "things.integ.life",
-    name: "Things",
-    url: "https://things.integ.life/",
-    description: {
-      en: "Catalog belongings and find where they are stored.",
-      zh: "记录物品，查找它们的存放位置。"
-    }
-  },
 ] as const;
 
 export const LANGUAGES: Record<Lang, { label: string; locale: string; pathPrefix: string }> = {
